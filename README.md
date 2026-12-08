@@ -1,3 +1,5 @@
+![DataExplorer AI](dataexplorer-ai-banner.jpeg)
+
 # DataExplorer AI
 
 
